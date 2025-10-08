@@ -1,0 +1,245 @@
+/* *{
+    border-style: solid;
+} */
+.row-1{
+    width: 100%;
+    height: 10vh;
+    color:rgb(10, 74, 146) ;
+    overflow: hidden;
+}
+li{
+    text-transform: uppercase;
+    display: inline;
+    font-size: 17px;
+    padding: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(5, 69, 143);
+}
+.abc {
+    font-size: 40px;
+    color: rgb(7, 61, 141);
+}
+
+
+
+
+
+
+
+
+.row-2{
+    width: 100%;
+    height: 80vh;
+    color:rgb(29, 61, 168) ;
+    display: flex;
+    overflow: hidden;
+}
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.col-1{
+    width: 33%;
+}
+.col-2{
+    width: 33%;
+}
+.col-3{
+    width: 34%;
+}
+
+
+
+
+
+
+
+
+
+
+.row-3{
+    width: 100%;
+    height: 80vh;
+    color:rgb(29, 61, 168) ;
+    display: flex;
+    overflow: hidden;
+}
+.col-4{
+    width: 33%;
+}
+.col-5{
+    width: 33%;
+}
+.col-6{
+    width: 34%;
+}
+
+
+
+
+
+
+
+
+
+.row-4{
+    width: 100%;
+    height: 80vh;
+    color:rgb(29, 61, 168) ;
+    display: flex;
+    overflow: hidden;
+}
+.col-7{
+    width: 33%;
+}
+.col-8{
+    width: 33%;
+}
+.col-9{
+    width: 34%;
+}
+
+
+
+
+
+
+
+
+
+.row-5{
+    width: 100%;
+    height: 80vh;
+    color:rgb(29, 61, 168) ;
+    display: flex;
+    overflow: hidden;
+}
+.col-10{
+    width: 33%;
+}
+.col-11{
+    width: 33%;
+}
+.col-12{
+    width: 34%;
+}
+
+
+
+
+
+
+
+
+
+
+
+.row-6{
+    width: 100%;
+    height: 80vh;
+    color:rgb(29, 61, 168) ;
+    display: flex;
+    overflow: hidden;
+}
+.col-13{
+    width: 33%;
+}
+.col-14{
+    width: 33%;
+}
+.col-15{
+    width: 34%;
+}
+
+
+
+
+
+
+
+
+
+
+.row-7{
+      width: 100%;
+      height: 70vh;
+      background-repeat: no-repeat;
+      background-size: contain;
+      color: rgb(255, 255, 255);
+      display: flex;
+      overflow: hidden;
+      background-color: rgb(10, 116, 116);
+    }
+    .col-16{
+      width: 50%;
+      display: flex;
+    }
+    .col-17{
+      width: 50%;
+    }
+    .col-17 h1{
+      padding-left: 60px;
+      margin-top: 100px;
+      font-size: 25px;
+      font-weight: 500px;
+    }
+    .col-17 h2{
+      margin-left: 60px;
+      display: inline;
+    }
+    .col-17 h3{
+      margin-left: 5px;
+      display: inline;
+    }
+    .col-17 h4{
+      margin-left: 5px;
+      display: inline;
+    }
+    .col-17 h5{
+      margin-left: 5px;
+      display: inline;
+    }
+    .col-17 h6{
+      margin-left: 5px;
+      display: inline;
+    }
+    .col-17 h7{
+      margin-left: 5px;
+      display: inline;
+    }
+    .col-17 form{
+      text-align: center;
+      padding-top: 50px;
+    }
+    .pov{
+      margin-left: 60px;
+      font-size: 20px;
+    }
+    .col-mon{
+      margin-left: 40px;
+      padding-top: 40px;
+    }
+    .col-dal{
+      padding-top: 40px;
+      margin-left: 100px;
+      font-size: 15px;
+    }
+    .col-17 input{
+      background-color: rgb(10, 116, 116);
+      color: aliceblue;
+      /* border-style: hidden; */
+      width: 200px;
+      height: 5vh;
+      font-size: 17px;
+      margin-left: 60px;
+    }
+    .col-17 button{
+      background-color: rgb(10, 116, 116);
+      color: aliceblue;
+      /* border-style: hidden; */
+      width: 120px;
+      height: 6vh;
+      font-size: 17px;
+      margin-left: 80px;
+    }
